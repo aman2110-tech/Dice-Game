@@ -1,0 +1,102 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 20px 0;
+  color: #222;
+}
+
+.player1, .player2 {
+  height: 400px;
+  width: 300px;
+  border: 3px solid black;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.player-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.dp {
+  height: 100px;
+  width: 100px;
+}
+
+.dice img {
+  height: 80px;
+  width: 80px;
+  display: none;
+  margin-top: 10px;
+}
+
+.diceimage1, .diceimage2 {
+ display: none;
+ height: 80px;
+}
+
+h3 {
+  margin-top: 10px;
+  color: black;
+}
+
+.buttoncontainer {
+  margin-top: 20px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #2bbfff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background-color: #1990cc;
+}
+
+#reset {
+  background-color: #4CAF50;
+}
+
+.crown {
+  height: 50px;
+  width: 50px;
+  display: none;
+  margin-bottom: 5px;
+}
+
+.lose {
+  height: 50px;
+  width: 80px;
+  display: none;
+  margin-bottom: 5px;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.table{
+  border: 2px solid black;
+}
